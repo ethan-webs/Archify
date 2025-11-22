@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archify - Secure Cloud Storage for Teams</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">Secure Cloud Storage for Teams</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="client-login">Client Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="navbar-brand">
+                    <div class="logo">
+                        <i class="fas fa-cloud"></i>
+                        <span>Archify</span>
+                    </div>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#solutions">Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pricing">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#resources">Resources</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Organize, Share, Collaborate</h1>
+                    <p class="hero-subtitle">The most trusted cloud storage platform for creative professionals. Keep your projects organized, secure, and accessible from anywhere.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg">Start Free Trial</button>
+                        <button class="btn btn-outline-secondary btn-lg" id="demo-tour">Watch Demo</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-mockup">
+                        <div class="mockup-container">
+                            <div class="mockup-header">
+                                <div class="mockup-dots">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="mockup-title">Archify Dashboard</div>
+                            </div>
+                            <div class="mockup-content">
+                                <div class="mockup-sidebar">
+                                    <div class="sidebar-item active">
+                                        <i class="fas fa-folder"></i>
+                                        <span>Projects</span>
+                                    </div>
+                                    <div class="sidebar-item">
+                                        <i class="fas fa-share-alt"></i>
+                                        <span>Shared</span>
+                                    </div>
+                                    <div class="sidebar-item">
+                                        <i class="fas fa-clock"></i>
+                                        <span>Recent</span>
+                                    </div>
+                                </div>
+                                <div class="mockup-main">
+                                    <div class="file-grid">
+                                        <div class="file-item">
+                                            <i class="fas fa-file-image"></i>
+                                            <span>Design_Concept.jpg</span>
+                                        </div>
+                                        <div class="file-item">
+                                            <i class="fas fa-file-pdf"></i>
+                                            <span>Project_Brief.pdf</span>
+                                        </div>
+                                        <div class="file-item">
+                                            <i class="fas fa-folder"></i>
+                                            <span>Assets</span>
+                                        </div>
+                                        <div class="file-item">
+                                            <i class="fas fa-file-video"></i>
+                                            <span>Presentation.mp4</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Powerful Features for Creative Teams</h2>
+                    <p class="section-subtitle">Everything you need to manage your creative projects efficiently</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <h3>Version History</h3>
+                        <p>Track every change with automatic versioning. Never lose your work with unlimited file history and easy rollback options.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Secure Sharing</h3>
+                        <p>Share files securely with password protection, expiration dates, and detailed access controls for complete peace of mind.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Advanced Search</h3>
+                        <p>Find any file instantly with AI-powered search that understands your content, tags, and project context.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section id="solutions" class="use-cases">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Built for Creative Professionals</h2>
+                    <p class="section-subtitle">See how different creative teams use Archify to streamline their workflow</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav nav-tabs use-case-tabs" id="useCaseTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="architects-tab" data-bs-toggle="tab" data-bs-target="#architects" type="button" role="tab">
+                                <i class="fas fa-drafting-compass"></i>
+                                Architects
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="designers-tab" data-bs-toggle="tab" data-bs-target="#designers" type="button" role="tab">
+                                <i class="fas fa-palette"></i>
+                                Designers
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="photographers-tab" data-bs-toggle="tab" data-bs-target="#photographers" type="button" role="tab">
+                                <i class="fas fa-camera"></i>
+                                Photographers
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="useCaseTabContent">
+                        <div class="tab-pane fade show active" id="architects" role="tabpanel">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h3>Perfect for Architecture Firms</h3>
+                                    <ul class="use-case-list">
+                                        <li><i class="fas fa-check"></i> Store and organize CAD files, blueprints, and 3D models</li>
+                                        <li><i class="fas fa-check"></i> Collaborate on large-scale projects with version control</li>
+                                        <li><i class="fas fa-check"></i> Share presentations with clients securely</li>
+                                        <li><i class="fas fa-check"></i> Archive completed projects for easy reference</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="use-case-image">
+                                        <i class="fas fa-building"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="designers" role="tabpanel">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h3>Ideal for Design Teams</h3>
+                                    <ul class="use-case-list">
+                                        <li><i class="fas fa-check"></i> Manage design assets and brand guidelines</li>
+                                        <li><i class="fas fa-check"></i> Streamline client approval workflows</li>
+                                        <li><i class="fas fa-check"></i> Organize projects by client and campaign</li>
+                                        <li><i class="fas fa-check"></i> Share high-resolution files without compression</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="use-case-image">
+                                        <i class="fas fa-paint-brush"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="photographers" role="tabpanel">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h3>Essential for Photography Studios</h3>
+                                    <ul class="use-case-list">
+                                        <li><i class="fas fa-check"></i> Store and organize thousands of high-res photos</li>
+                                        <li><i class="fas fa-check"></i> Create client galleries with custom branding</li>
+                                        <li><i class="fas fa-check"></i> Backup RAW files with automatic sync</li>
+                                        <li><i class="fas fa-check"></i> Share proofs and final images with clients</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="use-case-image">
+                                        <i class="fas fa-images"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Trusted by Creative Leaders</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Archify has revolutionized how our architecture firm manages projects. The version control and secure sharing features are game-changers."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Chen</h4>
+                                <span>Creative Director, Chen Architects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The organization features are incredible. We can find any design asset in seconds, and our client approval process is now seamless."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Marcus Rodriguez</h4>
+                                <span>Lead Designer, Pixel Studio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"As a wedding photographer, I need reliable storage for thousands of photos. Archify's backup and sharing features are perfect for my workflow."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Emma Thompson</h4>
+                                <span>Photographer, Emma Thompson Studios</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Simple, Transparent Pricing</h2>
+                    <p class="section-subtitle">Choose the plan that fits your creative team's needs</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Individual</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">9</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> 100GB Storage</li>
+                                <li><i class="fas fa-check"></i> Version History</li>
+                                <li><i class="fas fa-check"></i> Secure Sharing</li>
+                                <li><i class="fas fa-check"></i> Mobile Access</li>
+                                <li><i class="fas fa-check"></i> Email Support</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline-primary w-100">Get Started</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Team</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">29</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> 1TB Storage</li>
+                                <li><i class="fas fa-check"></i> Up to 10 Team Members</li>
+                                <li><i class="fas fa-check"></i> Advanced Collaboration</li>
+                                <li><i class="fas fa-check"></i> Priority Support</li>
+                                <li><i class="fas fa-check"></i> Custom Branding</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary w-100">Start Free Trial</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">99</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Unlimited Storage</li>
+                                <li><i class="fas fa-check"></i> Unlimited Team Members</li>
+                                <li><i class="fas fa-check"></i> Advanced Security</li>
+                                <li><i class="fas fa-check"></i> 24/7 Phone Support</li>
+                                <li><i class="fas fa-check"></i> Custom Integrations</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline-primary w-100">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="resources" class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <i class="fas fa-cloud"></i>
+                            <span>Archify</span>
+                        </div>
+                        <p>Secure cloud storage designed specifically for creative professionals and teams.</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Product</h5>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Resources</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Legal</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span>&copy; 2025 Archify. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Demo Tour Modal -->
+    <div class="modal fade" id="demoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Archify Demo Tour</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="demo-video">
+                        <div class="demo-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <p>Interactive Demo Video</p>
+                            <small>Experience Archify's features in action</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
